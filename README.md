@@ -8,7 +8,7 @@ Backend developer working with Java and Spring Boot. I build scalable, reliable 
 
 ### [OwnTheDiff](https://github.com/mahmutsyilmz/ownthediff)
 
-An AI product team that won't write your code for you. A set of Agent Skills that turns Claude Code, Codex or OpenCode into a product manager, business analyst, product owner and senior developer. They coach junior developers through real product work and accept it only on real evidence.
+Your AI writes the code. You own the diff. A set of Agent Skills that turns Claude Code, Codex or OpenCode into a product manager, business analyst, product owner and senior developer. The AI writes the code; junior developers decide what it does, explain it line by line and prove it works before anything is accepted.
 
 `Python` `Agent Skills` `Claude Code` `GitHub Actions`
 
